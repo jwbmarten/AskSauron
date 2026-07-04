@@ -105,7 +105,29 @@ AskSauron Homepage Search Bar
   <img src="assets/architecture_2.png" width="950">
 </p>
 
-
+## Project Structure
+```
+Root/
+├── crawler/
+│   ├── scrpit/           # Scripts, seeds.txt, blacklisted-urls.txt
+│   ├── jar/              # crawler.jar, job-*.jar, __worker*.jar
+│   ├── logs/
+│   └── timestemp/
+├── crawler data/         # Corpus
+├── data/                 # KVS data (only folder in root)
+├── build/                # Compiled classes
+├── lib/                  # Porter Stemmer
+├── src/cis5550           # Source code
+│   ├── external/
+│   ├── flame/
+│   ├── frontend/
+│   ├── generic/
+│   ├── jobs/
+│   ├── kvs/
+│   ├── tools/
+│   └── webserver/
+└── staticFiles/          # Static files for the frontend
+```
 
 ## Technical Challenges
 
